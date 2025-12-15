@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    background: #f3f4f6;
+    padding: 20p 14px;
+}
+
+.main-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 38px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+/* ===== GRID LAYOUT ===== */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+max-width: 1400px;
+margin: 0 auto;
+
+}
+
+/* ===== CARD ITEMS ===== */
+.grid-item {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.grid-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== SECTION TITLES ===== */
+.grid-item h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #111827;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    padding: 8px 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 12px;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* ===== SPINNER ===== */
+#currency-spinner {
+    display: inline-block;
+    margin-left: 10px;
+    font-size: 18px;
+    opacity: 0.7;
+}
+
+.spinning {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* ===== OUTPUT AREAS ===== */
+.output {
+    background: #eef2ff;
+    padding: 12px;
+    border-radius: 8px;
+    min-height: 50px;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #1e293b;
+}
+
+/* ===== IMAGES ===== */
+.output img {
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+/* ===== GITHUB INPUT BOX ===== */
+#github-input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    margin-bottom: 10px;
+}
+
+/* ===== GITHUB OUTPUT IMAGE ===== */
+#github-output img {
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* ===== MOVIE LIST ===== */
+#movies-output div:hover {
+    background: #bfdbfe;
+    transform: scale(1.02);
+    transition: 0.15s ease;
+
+    .output img {
+    opacity: 0;
+    animation: fadeIn 0.4s forwards ease;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+}
+
+
+
+
